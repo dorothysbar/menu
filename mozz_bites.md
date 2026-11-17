@@ -1,5 +1,9 @@
 # Mozzarella Bites
 
+    1/3rd pan dry dredge
+    1/3rd pan wet dredge
+    1/3rd pan seasoned panko
+
 * Single batter is a better cheese/breadcrumb ratio
 * Bites give a more satisfying pull than sticks
 * Freezing helps prevent cheese from melting through
