@@ -1,5 +1,7 @@
 # Dry Dredge
 
+Used in batters for wings, mozz bites
+
     150g (1 cup) AP Flour
     75g (1/2 cup) corn starch
     6g (1.5 tsp) Baking Powder
