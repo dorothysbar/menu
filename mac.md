@@ -3,13 +3,16 @@
 
 
 ## Pasta
-
     454g Cavatappi
 
 1. Par boil pasta in salted water (9 minutes)
 2. Retain 1 cup of salty pasta water
 
+**FIXME: How to portion? At ChiFi we portioned into plastic bags :/**
+
 ## Bechamel
+
+**FIXME: Yield in some reasonable increment. Cambro container? 9-pans?**
 
     230g White Cheddar
     230g Monterey Jack
@@ -47,5 +50,7 @@ Bring heavy cream and cheese blend to room temp. Prevents bechamel from breaking
 
 ## Finishing Cheese Blend
 
-  115g sharp cheddar
-  115g parmigiano reggiano
+Yields one 9-pan
+
+    1 kg sharp cheddar
+    1 kg parmigiano reggiano
