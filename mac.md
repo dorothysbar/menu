@@ -12,6 +12,8 @@
 
 ## Bechamel
 
+20 min prep time
+
 **FIXME: Yield in some reasonable increment. Cambro container? 9-pans?**
 
     230g White Cheddar
@@ -25,28 +27,33 @@ Shred cheese blend while cold. Hard cheese is easier to shred!
 
 Bring heavy cream and cheese blend to room temp. Prevents bechamel from breaking. Cheese incorporates more smoothly.
 
-    1 tsp olive oil
-    2 shallots, finely diced **FIXME: real measurement**
-    10 cloves garlic, finely diced **FIXME: real measurement**
-    3 tbsp AP four
-    3 tbsp unsalted butter
-    4 tsp smoked paprika
-    black pepper **FIXME: measurement**
-    salt **FIXME: measurement**
-    nutmeg **FIXME: measurement**
-    2 tsp dijon mustard
+    25g olive oil
+    64g (~2) shallots, finely diced
+    32g (~10–14 cloves) garlic, finely diced
+    42g AP four
+    42g unsalted butter
+    6g smoked paprika
+    4g black pepper
+    4g salt
+    2g nutmeg
+    10g dijon mustard
+
+    20g corn starch
+    40g water
+
+    3qt saucier
 
 1. Heat saucier over medium low
 2. Add olive oil
-3. Cook shallot until soft and fragrant, stirring occasionally. **FIXME: needs time**
-4. Add garlic and cook until soft and fragrant, stirring occasionally **FIXME: needs time**
-5. Add butter and stir until melted
-6. Whist in flour and cook until blonde, not browned **FIXME: needs time**
-7. Season with smoked paprika, nutmeg, black pepper. DO NOT SALT
-8. Add evaporated milk, heavy cream, dijon mustard all at once and whisk
+3. Cook shallot until soft and fragrant, stirring occasionally. 5 minutes from cold.
+4. Add garlic and cook until soft and fragrant, stirring occasionally. 2 min
+5. Add butter and stir until melted. 2 min. ** cubed butter might cook faster **
+6. Whist in flour and cook until blonde, not browned. 2 min
+7. Season with smoked paprika, nutmeg, black pepper, salt
+8. Add evaporated milk, heavy cream, dijon mustard all at once and whisk 1 min
 9. Raise temperature to medium
-10. Fold in cheese blend
-11. Fold in pasta water until smooth and creamy
+10. Fold in cheese blend 5 min
+11. Fold in corn starch slurry until smooth and creamy 5 min
 
 ## Finishing Cheese Blend
 
