@@ -5,7 +5,7 @@
 ## Pasta
     454g Cavatappi
 
-1. Par boil pasta in salted water (9 minutes)
+1. Par boil pasta in salted water (8 minutes)
 2. Retain 1 cup of salty pasta water
 
 **FIXME: How to portion? At ChiFi we portioned into plastic bags :/**
