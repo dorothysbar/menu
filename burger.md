@@ -10,14 +10,17 @@
 
 ## Sauce
 
-  Mayo
-  Mustard
-  Ketchup
-  Dill relish
-  Paprika
-  Fresh cracked black pepper
-  Parsley
-  Rep pepper flake
+  60g Mayo
+  20g Mustard
+  40g Ketchup
+  
+  80g Dill relish
+  
+  0.5g Paprika
+  0.5g Fresh cracked black pepper
+  4g Parsley
+  2g Red pepper flake
+  
   Honey?
 
 ## Method
