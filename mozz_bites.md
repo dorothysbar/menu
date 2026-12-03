@@ -25,7 +25,7 @@ Mix in a 1/3rd pan. You can lid and shake it.
 
 ## Prep
 
-1. Cut cheese into 3/4" cubes
+1. Cut cheese into 32g (3/4") cubes
 2. Toss cheese cubes in [dry dredge](dry_dredge.md) so that they are completely coated. Then Shake off the excess flour
 4. Roll in egg wash until completely coated
 5. Add to breadcrumbs and fully coat so that there are no holes for the cheese to melt through. Shaking these in a lidded container works well.
