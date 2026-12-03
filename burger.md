@@ -10,9 +10,10 @@
 
 ## Sauce
 
-  60g Mayo
-  20g Mustard
-  40g Ketchup
+  80g Mayo
+  60g Ketchup
+  30g Mustard
+ 
   
   80g Dill relish
   
