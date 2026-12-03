@@ -8,8 +8,8 @@ Used in batters for wings, mozz bites
     
     5g (1 tsp) salt
     5g (1 tsp) garlic powder
-    4g (1/2 tsp) black pepper
-    4g (1/2 tsp) white pepper
+    2g (1/2 tsp) black pepper
+    2g (1/2 tsp) white pepper
 
 * Corn starch prevents the flour from forming glutens
 * Baking Powder makes the batter lighter
