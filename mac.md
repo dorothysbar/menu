@@ -28,7 +28,7 @@ Bring heavy cream and cheese blend to room temp. Prevents bechamel from breaking
     32g unsalted butter
     
     6g smoked paprika
-    4g black pepper
+    2g black pepper
     4g salt
     2g nutmeg
 
