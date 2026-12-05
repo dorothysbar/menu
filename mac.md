@@ -30,7 +30,7 @@ Bring heavy cream and cheese blend to room temp. Prevents bechamel from breaking
     6g smoked paprika
     2g black pepper
     4g salt
-    2g nutmeg
+    1.5g nutmeg
 
     10g dijon mustard
     12 fl oz evaporated milk
