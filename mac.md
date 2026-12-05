@@ -17,15 +17,7 @@ Par boil pasta in salted water (8 minutes)
 
 **FIXME: Yield in some reasonable increment. Cambro container? 9-pans?**
 
-    230g White Cheddar
-    230g Monterey Jack
-    200g Gouda
-
 Shred cheese blend while cold. Hard cheese is easier to shred!
-
-    12 fl oz evaporated milk
-    16 fl oz heavy cream
-
 Bring heavy cream and cheese blend to room temp. Prevents bechamel from breaking. Cheese incorporates more smoothly.
 
     25g olive oil
@@ -39,7 +31,14 @@ Bring heavy cream and cheese blend to room temp. Prevents bechamel from breaking
     4g black pepper
     4g salt
     2g nutmeg
+
     10g dijon mustard
+    12 fl oz evaporated milk
+    16 fl oz heavy cream
+
+    230g White Cheddar
+    230g Monterey Jack
+    200g Gouda
 
     20g corn starch
     40g water
