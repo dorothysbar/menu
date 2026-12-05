@@ -31,8 +31,10 @@ Bring heavy cream and cheese blend to room temp. Prevents bechamel from breaking
     25g olive oil
     64g (~2) shallots, finely diced
     32g (~10–14 cloves) garlic, finely diced
-    42g AP four
-    42g unsalted butter
+    
+    32g AP four
+    32g unsalted butter
+    
     6g smoked paprika
     4g black pepper
     4g salt
